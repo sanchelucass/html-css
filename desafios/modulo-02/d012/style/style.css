@@ -3,22 +3,207 @@
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
 
 header h1 {
-    color: white;
-    font-family: "Passion One", sans-serif;
-    font-weight: normal;
-    padding-top: 30px;
-    margin-bottom: 10px;
-    font-size: 3em;
-    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.281);
+    display: block;
+    color: rgb(255, 255, 255);
+    font-family: "Passion One", cursive;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 96px;
+    line-height: normal;
+    margin: 0px;
+    padding: 50px 0px 0px;
+    border: 0px none rgb(255, 255, 255);
     background-color: black;
     text-align: center;
+    width: 944.667px;
+    height: 105.333px;
+    text-transform: none;
+    text-decoration: none;
+
 }
 
 header p {
     display: block;
-    
-    font-family: "Passion One", cursive;
-    font-size: 1.5em;
-    margin-top: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(255, 255, 255);
+    background-color: black;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin: 0px;
     text-align: center;
+    padding: 0px 0px 50px;
+    border: 0px none rgb(255, 255, 255);
+    width: 944.667px;
+    height: 20.3333px;
+    text-transform: none;
+    text-decoration: none;
+}
+
+header p a {
+    display: inline;
+    color: rgb(255, 255, 255);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin: 0px;
+    text-align: center;
+    padding: 0px;
+    border: 0px none rgb(255, 255, 255);
+    text-transform: none;
+    text-decoration: none;
+}
+
+.section0 {
+    display: block;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    font-family: Sriracha, cursive;
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 102px;
+    margin: 0px;
+    padding: 60px 0px 60px 30px;
+    border: 0px none rgb(0, 0, 0);
+    width: 1429px;
+    height: 827px;
+    text-transform: none;
+    text-decoration: none;
+    text-align: start;
+}
+
+
+
+main .cordel1 {
+    display: block;
+    color: rgb(0, 0, 0);
+    font-family: "Sriracha", cursive;
+    font-size: 33px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 67px;
+    margin: 0px;
+    padding: 0px 0px 67px;
+    border: 0px none rgb(0, 0, 0);
+    width: 914px;
+    height: 470.172px;
+    text-transform: none;
+    text-decoration: none;
+    text-align: start;
+}
+
+
+
+main .cordel2 {
+    display: inline-block;
+    color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0.5);
+    font-family: "Sriracha", cursive;
+    font-size: 47px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 95px;
+    margin: 0px;
+    padding: 5px;
+    border: 0px none rgb(255, 255, 255);
+    width: 557px;
+    height: 671px;
+    text-transform: none;
+    text-decoration: none;
+    text-align: start;
+}
+
+main .cordel3 {
+    display: block;
+        color: rgb(0, 0, 0);
+        font-family: "Sriracha", cursive;
+        font-size: 33px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 67px;
+        margin: 0px;
+        padding: 0px 0px 67px;
+        border: 0px none rgb(0, 0, 0);
+        width: 914px;
+        height: 470.172px;
+        text-transform: none;
+        text-decoration: none;
+        text-align: start;
+    }
+
+main .cordel4 {
+    display: block;
+        color: rgb(0, 0, 0);
+        font-family: "Sriracha", cursive;
+        font-size: 33px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 67px;
+        margin: 0px;
+        padding: 0px 0px 67px;
+        border: 0px none rgb(0, 0, 0);
+        width: 914px;
+        height: 470.172px;
+        text-transform: none;
+        text-decoration: none;
+        text-align: start;
+    }
+
+main .cordel5 {
+        display: inline-block;
+            color: rgb(255, 255, 255);
+            background-color: rgba(0, 0, 0, 0.5);
+            font-family: "Sriracha", cursive;
+            font-size: 47px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 95px;
+            margin: 0px;
+            padding: 5px;
+            border: 0px none rgb(255, 255, 255);
+            width: 557px;
+            height: 671px;
+            text-transform: none;
+            text-decoration: none;
+            text-align: start;
+}
+
+main .cordel6 {
+    display: block;
+        color: rgb(0, 0, 0);
+        font-family: "Sriracha", cursive;
+        font-size: 33px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 67px;
+        margin: 0px;
+        padding: 0px 0px 67px;
+        border: 0px none rgb(0, 0, 0);
+        width: 914px;
+        height: 470.172px;
+        text-transform: none;
+        text-decoration: none;
+        text-align: start;
+    }
+
+main .cordel7 {
+        display: block;
+            color: rgb(0, 0, 0);
+            font-family: "Sriracha", cursive;
+            font-size: 33px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 67px;
+            margin: 0px;
+            padding: 0px 0px 67px;
+            border: 0px none rgb(0, 0, 0);
+            width: 914px;
+            height: 470.172px;
+            text-transform: none;
+            text-decoration: none;
+            text-align: start;
 }
