@@ -1,0 +1,24 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+header h1 {
+    color: white;
+    font-family: "Passion One", sans-serif;
+    font-weight: normal;
+    padding-top: 30px;
+    margin-bottom: 10px;
+    font-size: 3em;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.281);
+    background-color: black;
+    text-align: center;
+}
+
+header p {
+    display: block;
+    
+    font-family: "Passion One", cursive;
+    font-size: 1.5em;
+    margin-top: 10px;
+    text-align: center;
+}
