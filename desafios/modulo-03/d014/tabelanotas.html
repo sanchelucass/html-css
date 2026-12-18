@@ -13,37 +13,44 @@
             border-collapse: collapse;
         }
 
-        th {
+        th, td {
             border: 1px solid black;
             padding: 10px;
-            background-color: rgba(128, 128, 128, 0.685);
-            color: white;
+            text-align: center;
             
         }
         
-        td {
-            border: 1px solid black;
+         th.cor, td.cor {
+            background-color: gray;
+            color: white;
+        } 
+        
+        td.ex {
+            font-weight: bold;
         }
 
+        td.hu {
+            font-weight: bold;
+        }
     </style>
 </head>
 <body>
     <table>
         <thead>
             <tr>
-            <th colspan="2">Area</th>
-            <th colspan="2">Disciplinas</th>
-            <th colspan="2">Notas</th>
-            <th colspan="2">Media</th>
+                <th class="cor" rowspan="2" scope="row">Área</th>
+                <th class="cor" rowspan="2" scope="row">Disciplinas</th>
+                <th class="cor" colspan="2" scope="colgroup">Notas</th>
+                <th class="cor" rowspan="2" scope="row">Média</th>
             </tr>
             <tr>
-                <th>Nota 1</th>
-                <th>Nota 2</th>
+                <th class="cor" scope="row">Nota 1</th>
+                <th class="cor" scope="col">Nota 2</th>
             </tr>
         </thead>
         <tbody>
             <tr>
-                <td rowspan="4">Exatas</th>
+                <td rowspan="4" class="ex">Exatas</th>
                 <td>Matematica</td>
                 <td>0.0</td>
                 <td>0.0</td>
@@ -68,11 +75,11 @@
                 <td>0.0</td>
             </tr>
             <tr>
-                <th colspan="4" style="text-align: left;">Media de Exatas</th>
-                <td>0.0</td>
+                <th colspan="4" style="text-align: left;" class="cor">Media de Exatas</th>
+                <td class="cor">0.0</td>
             </tr>
             <tr>
-                <td rowspan="2">Humanas</td>
+                <td rowspan="2" class="hu">Humanas</td>
                 <td>Historia</td>
                 <td>0.0</td>
                 <td>0.0</td>
@@ -85,8 +92,8 @@
                 <td>0.0</td>
             </tr>
             <tr>
-                <th colspan="4" style="text-align: left;">Media de Humanas</th>
-                <td>0.0</td>
+                <th colspan="4" style="text-align: left;" class="cor">Media de Humanas</th>
+                <td class="cor">0.0</td>
             </tr>
         </tbody>
         <tfoot>
